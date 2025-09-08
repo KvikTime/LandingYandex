@@ -1,0 +1,24 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/container.css";
+@import "global/visually-hidden.css";
+@import "global/variables.css";
+
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/header.css";
+@import "blocks/subtitle.css";
+@import "blocks/banner.css";
+@import "blocks/footer.css";
+@import "blocks/btn.css";
+@import "blocks/running-line.css";
+@import "blocks/support.css";
+@import "blocks/stages.css";
+@import "blocks/description.css";
+@import "blocks/timetable.css";
+@import "blocks/entrants.css";
+@import "blocks/slider-entrants.css";
+@import "blocks/card.css";

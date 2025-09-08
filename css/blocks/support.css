@@ -1,0 +1,154 @@
+.support {
+  padding-top: 108px;
+  padding-bottom: 184px;
+  background-color: var(--white);
+}
+
+.support__idea {
+  margin-bottom: 63px;
+  position: relative;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 135%;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.support__idea-wrapper {
+  max-width: 62%;
+}
+
+.support__tourney {
+  display: inline;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 135%;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.support__image {
+  position: absolute;
+  top: -28px;
+  right: 0;
+  border-radius: 50%;
+}
+
+.support__span {
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: 0.012em;
+}
+
+.support__game {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.support__grandmaster {
+  position: relative;
+  left: -28px;
+}
+
+.support__info-banner {
+  padding-top: 30px;
+  position: relative;
+  left: -12px;
+}
+
+@media (max-width: 1120px) {
+  .support {
+    padding-top: 50px;
+  }
+
+  .support__idea-wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    gap: 23px;
+    max-width: 100%;
+  }
+
+  .support__tourney {
+    text-align: center;
+  }
+
+  .support__image {
+    margin-bottom: 3px;
+    position: initial;
+  }
+
+  .support__game {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .support__info-banner {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    position: initial;
+  }
+}
+
+@media (max-width: 768px) {
+  .support {
+    padding-bottom: 121px;
+  }
+
+  .support__tourney {
+    text-align: left;
+    font-size: 28px;
+    line-height: 135%;
+  }
+
+  .support__image {
+    max-width: 335px;
+  }
+
+  .support__idea {
+    margin-bottom: 33px;
+  }
+
+  .support__grandmaster {
+    max-width: 375px;
+    left: 0px;
+  }
+
+  .support__info-banner {
+    padding-top: 25px;
+  }
+}
+
+@media (max-width: 576px) {
+  .support__more {
+    font-size: 18px;
+  }
+
+}
+
+@media (max-width: 374px) {
+  .support__grandmaster,
+  .support__image {
+    max-width: 300px;
+  }
+}

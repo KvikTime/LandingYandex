@@ -1,0 +1,16 @@
+.header {
+  padding: 26px 0;
+  position: absolute;
+  width: 100%;
+  background-color: initial;
+}
+
+@media (max-width: 578px) {
+  .header {
+    padding: 16px 0;
+  }
+
+  .header__logo svg{
+    width: 213px;
+  }
+}

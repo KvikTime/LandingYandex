@@ -1,0 +1,36 @@
+.subtitle {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 110%;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.subtitle__span {
+  text-align: center;
+}
+
+.subtitle__span--position {
+  position: relative;
+  left: 17px;
+}
+
+@media (max-width: 578px) {
+  .subtitle__span {
+    text-align: left;
+  }
+}
+
+@media (max-width: 375px) {
+  .subtitle__span {
+    text-align: center;
+  }
+}

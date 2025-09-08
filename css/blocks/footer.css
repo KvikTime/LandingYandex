@@ -1,0 +1,18 @@
+.footer {
+  background: var(--cream);
+  padding: 40px 0 70px;
+}
+
+.footer__text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 120%;
+  color: var(--dark);
+}
+
+@media (max-width: 375px) {
+  .footer {
+    padding-bottom: 60px;
+  }
+}
+

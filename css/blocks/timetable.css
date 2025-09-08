@@ -1,0 +1,156 @@
+.timetable {
+  margin: 60px 0 48px;
+  border: none;
+  border-spacing: initial;
+  width: 100%;
+}
+
+.timetable__body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.timetable__row {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+
+.timetable__row:not(:last-child)::after {
+  position: absolute;
+  content: "";
+  width: 12px;
+  height: 2px;
+  background: var(--beige);
+  right: -12px;
+  bottom: -2px;
+}
+
+.timetable__row:not(:last-child) {
+  border-bottom: 2px solid var(--beige);
+}
+
+.timetable__cell {
+  width: 100%;
+}
+
+.timetable__cell:first-child {
+  max-width: 307px;
+  border-right: 2px solid var(--beige);
+}
+
+.timetable__row:not(:first-child) .timetable__cell {
+  padding-top: 15px;
+}
+
+.timetable__row:not(:last-child) .timetable__cell {
+  padding-bottom: 15px;
+}
+
+.timetable__field-data {
+  display: inline-block;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 120%;
+  color: var(--dark);
+  opacity: 0.7;
+}
+
+.timetable__text {
+  display: inline-block;
+  padding-left: 14px;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  color: var(--dark);
+}
+
+.timetable__row .timetable__text--sale {
+  padding-top: 0;
+}
+
+
+.timetable__text--sale {
+  position: relative;
+  font-weight: 600;
+}
+
+.timetable__text--sale+.timetable__text {
+  padding-left: 7px;
+}
+
+.timetable__text--sale::before {
+  position: absolute;
+  content: "";
+  height: 2px;
+  background: var(--red);
+  right: 0;
+  width: 88%;
+  top: 52%;
+}
+
+@media (max-width: 578px) {
+  .timetable {
+    margin-top: 44px;
+    margin-bottom: 41px;
+  }
+
+  .timetable__row--flex .timetable__cell:last-child .timetable__text {
+    margin-left: -21px;
+  }
+
+  .timetable__row {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .timetable__row:not(:first-child) {
+    padding-top: 14px;
+  }
+
+  .timetable__row:not(:last-child) {
+    padding-bottom: 16px;
+  }
+
+  .timetable__text {
+    padding-left: 0;
+  }
+
+  .timetable__row:not(:last-child) .timetable__cell {
+    padding: 0;
+  }
+
+  .timetable__row:not(:first-child) .timetable__cell {
+    padding: 0;
+  }
+
+  .timetable__row .timetable__cell {
+    border-right: none;
+  }
+
+  .timetable__row--flex {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .timetable__row:not(:last-child)::after {
+    display: none;
+  }
+}
